@@ -8,7 +8,7 @@
 1. for 2" it's 8 feet max
 1. for 3" it's 12 feet max
 
-*** Mistakes
+#### Mistakes
 
 - Can't have slope greater than inner diameter of pipe
 - Can't use a Y-fitting
