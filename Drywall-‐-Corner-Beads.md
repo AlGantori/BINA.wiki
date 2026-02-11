@@ -1,0 +1,7 @@
+
+# Corner Beads
+![image](http://i.ytimg.com/vi/cNd6e6Oyua4/sddefault.jpg)
+- https://www.youtube.com/watch?v=cNd6e6Oyua4
+
+![image](http://i.ytimg.com/vi/09_Km_H9O18/sddefault.jpg)
+- https://www.youtube.com/watch?v=09_Km_H9O18
