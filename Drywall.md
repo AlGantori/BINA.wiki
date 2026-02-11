@@ -9,3 +9,6 @@
 ![image](http://i.ytimg.com/vi/GorutlUSDFs/sddefault.jpg)
 - https://www.youtube.com/watch?v=GorutlUSDFs
 
+# Mixing
+![image](http://i.ytimg.com/vi/sKq-Qy94kyg/sddefault.jpg)
+- https://www.youtube.com/shorts/sKq-Qy94kyg
