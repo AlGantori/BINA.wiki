@@ -17,7 +17,7 @@
 - https://www.youtube.com/watch?v=qtvbf_g-4aI
 
 
-# Installing 2x4 vertically on drywall not studs
+# Installing 2x4 vertically on drywall no studs
 
 ![image](http://i.ytimg.com/vi/GEoJmzmGAg0/sddefault.jpg)
 - https://www.youtube.com/shorts/GEoJmzmGAg0
