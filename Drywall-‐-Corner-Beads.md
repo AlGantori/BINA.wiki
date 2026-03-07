@@ -1,4 +1,12 @@
 
+# Corner Bead Metal
+![image](http://i.ytimg.com/vi/suiiGVhyK1g/sddefault.jpg)
+- https://www.youtube.com/watch?v=suiiGVhyK1g
+
+![image](http://i.ytimg.com/vi/U6uHDzT6KAk/sddefault.jpg)
+- https://www.youtube.com/watch?v=U6uHDzT6KAk
+
+
 # Corner Beads
 ![image](http://i.ytimg.com/vi/cNd6e6Oyua4/sddefault.jpg)
 - https://www.youtube.com/watch?v=cNd6e6Oyua4
