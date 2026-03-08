@@ -2,3 +2,6 @@
 # Paper Taping
 ![image](http://i.ytimg.com/vi/EASP7bIkk0k/sddefault.jpg)
 - https://www.youtube.com/watch?v=EASP7bIkk0k
+
+![image](http://i.ytimg.com/vi/uAruyLLPqe4/sddefault.jpg)
+- https://www.youtube.com/watch?v=uAruyLLPqe4
