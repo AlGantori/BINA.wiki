@@ -7,3 +7,6 @@
 - For a 12x24 tile the troweling needs to be parallel to the 12" side, ie. across the width.
 
 
+## Floor Mosaic
+![image](http://i.ytimg.com/vi/F_-YWi2yKl4/sddefault.jpg)
+- https://www.youtube.com/watch?v=F_-YWi2yKl4
