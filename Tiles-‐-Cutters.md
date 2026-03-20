@@ -22,3 +22,8 @@
 <img alt="image" src="https://github.com/user-attachments/assets/b25ba686-3810-4953-88ac-a1c3479d4567" />
 
 - https://www.homedepot.com/p/Husky-24-in-Tile-Cutter-with-Tungsten-Carbide-Blade-and-Adjustable-Gauge-JHD600/325274689?MERCH=REC-_-pipsem-_-316634462-_-0-_-n/a-_-n/a-_-n/a-_-n/a-_-n/a
+
+
+![image](http://i.ytimg.com/vi/aOxBqHNeOQ8/sddefault.jpg)
+- https://www.youtube.com/watch?v=aOxBqHNeOQ8
+
