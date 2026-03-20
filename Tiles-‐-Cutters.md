@@ -12,3 +12,13 @@
 <img alt="image" src="https://github.com/user-attachments/assets/785fe280-45bc-4abc-baa5-06e5c2b24385" />
 
 - https://www.amazon.com/dp/B0C9M9RDD6
+
+
+<img alt="image" src="https://github.com/user-attachments/assets/e3a34ed1-d40d-4aba-badf-a0a543ce7e42" />
+
+- https://www.homedepot.com/p/QEP-24-in-Ceramic-and-Porcelain-Professional-Tile-Cutter-with-7-8-in-Scoring-Wheel-with-Ball-Bearings-10630/316634462
+
+
+<img alt="image" src="https://github.com/user-attachments/assets/b25ba686-3810-4953-88ac-a1c3479d4567" />
+
+- https://www.homedepot.com/p/Husky-24-in-Tile-Cutter-with-Tungsten-Carbide-Blade-and-Adjustable-Gauge-JHD600/325274689?MERCH=REC-_-pipsem-_-316634462-_-0-_-n/a-_-n/a-_-n/a-_-n/a-_-n/a
