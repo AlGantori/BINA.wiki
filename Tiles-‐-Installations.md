@@ -4,6 +4,7 @@
 
 - https://www.tilecoach.com/product-page/leveling-clips-starter-pack-1-16
 
+
 # Installing 12x24 Wall tiles
 ![image](http://i.ytimg.com/vi/w-5DeaZpDNg/sddefault.jpg)
 - https://www.youtube.com/shorts/w-5DeaZpDNg
