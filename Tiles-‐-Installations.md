@@ -20,3 +20,9 @@
 - https://www.youtube.com/watch?v=557TuU31fqs
 
 # Installing 12x24 Floor tiles
+
+# Large Format
+
+![image](http://i.ytimg.com/vi/pPIym-dMvpQ/sddefault.jpg)
+- https://www.youtube.com/shorts/pPIym-dMvpQ
+
