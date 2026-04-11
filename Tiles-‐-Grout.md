@@ -1,3 +1,8 @@
+# Mistakes / Tips
+
+- Do not use a high speed mixer, it will set very fast (because of the air introduced)
+- Water first
+
 
 # Basics
 
@@ -17,3 +22,9 @@ https://www.youtube.com/watch?v=dxPmaMQYkOU&t=171s
 
 ![image](http://i.ytimg.com/vi/Kcomp75oa2g/sddefault.jpg)
 - https://www.youtube.com/watch?v=Kcomp75oa2g
+
+# Epoxy
+
+![image](http://i.ytimg.com/vi/diTu2FDAH_Q/sddefault.jpg)
+- https://youtu.be/diTu2FDAH_Q
+
