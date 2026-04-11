@@ -4,4 +4,8 @@
 the nozzle can create a final finish
 
 - If you are laying a caulk bead on an inside corner than driving away the nozzle tip in strokes matching your trigger presses may lay a uniform bead.
-If you pull away too fast you risk pulling/streching the caulk bead.
+If you pull away too fast you risk pulling/stretching the caulk bead.
+
+
+![image](http://i.ytimg.com/vi/cQNIv2QqP00/sddefault.jpg)
+- https://youtu.be/cQNIv2QqP00
