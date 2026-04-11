@@ -1,0 +1,7 @@
+
+# Tips
+- If you are filling a crack, then move into the crack (upstream) watching the bead emerge into the crack in front of the nozzle while the back of
+the nozzle can create a finish
+
+- If you are laying a caulk bead on an inside corner than driving away the nozzle tip in strokes matching your trigger presses may lay a uniform bead.
+If you pull away too fast you risk pulling/streching the caulk bead.
