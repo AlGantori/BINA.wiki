@@ -11,3 +11,11 @@ If you pull away too fast you risk pulling/stretching the caulk bead.
 
 ![image](http://i.ytimg.com/vi/cQNIv2QqP00/sddefault.jpg)
 - https://youtu.be/cQNIv2QqP00
+
+![image](http://i.ytimg.com/vi/9Zigh0ksrAU/sddefault.jpg)
+- https://www.youtube.com/watch?v=9Zigh0ksrAU
+
+![image](http://i.ytimg.com/vi/9riTpAjyfLM/sddefault.jpg)
+- https://www.youtube.com/watch?v=9riTpAjyfLM
+
+
