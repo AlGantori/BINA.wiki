@@ -26,3 +26,8 @@ Cross-Linking | Has the highest degree of cross-linking (∼85%−89%). | Has a 
 
 ![image](http://i.ytimg.com/vi/sd8JBZnyjNM/sddefault.jpg)
 - https://www.youtube.com/watch?v=sd8JBZnyjNM
+
+![image](http://i.ytimg.com/vi/-zqPAnnVGvQ/sddefault.jpg)
+- https://www.youtube.com/watch?v=-zqPAnnVGvQ
+- 1/4'' Push To Connect Union: https://www.amazon.com/Malida-straight-connect-system-10pack/dp/B016DZHBH0
+- 1/4" Barbed adapter: https://www.homedepot.com/pep/DIAL-1-4-in-Evaporative-Cooler-Poly-Tube-Adapter-95035/100111542?source=shoppingads&locale=en-US&pla&mtc=SHOPPING-BF-CDP-GGL-D26P-026_002_AIR_CIRC_ACC-NA-NA-NA-PMAX-NA-NA-NA-NA-NBR-NA-NA-NEW-PMax&cm_mmc=SHOPPING-BF-CDP-GGL-D26P-026_002_AIR_CIRC_ACC-NA-NA-NA-PMAX-NA-NA-NA-NA-NBR-NA-NA-NEW-PMax-71700000097492027--&gclid=CjwKCAjwjYKjBhB5EiwAiFdSfglILyMXvOtPenOIldHcbMo0JS1IVnv-D3PPhkLuw0yaOKnD6YxB8xoCGpMQAvD_BwE&gclsrc=aw.ds
