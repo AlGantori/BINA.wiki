@@ -19,3 +19,10 @@ Cross-Linking | Has the highest degree of cross-linking (∼85%−89%). | Has a 
 </body>
 </html>
 
+
+# PEX to compression
+- don't use metal ferules on plastic tubing
+- 1/2" stainless steel stiffener 
+
+![image](http://i.ytimg.com/vi/sd8JBZnyjNM/sddefault.jpg)
+- https://www.youtube.com/watch?v=sd8JBZnyjNM
